@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#12051f" />
+    <title>Для тебя, моя любовь</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+    <main class="scene">
+      <section class="intro" id="intro" aria-label="Открыть письмо">
+        <p class="eyebrow">Для самой дорогой</p>
+        <h1>
+          <span>Есть слова,</span>
+          <span class="title-accent">которые я хочу тебе сказать</span>
+        </h1>
+        <p class="intro-note">Маленькая история, написанная для тебя</p>
+        <button class="envelope" id="openLetter" type="button" aria-label="Открыть любовное письмо">
+          <span class="envelope-shadow"></span>
+          <span class="back"></span>
+          <span class="letter-preview">
+            <span class="preview-note">от всего сердца<br /><b>для тебя</b></span>
+            <span class="preview-heart">♥</span>
+          </span>
+          <span class="front left"></span>
+          <span class="front right"></span>
+          <span class="front bottom"></span>
+          <span class="flap"></span>
+        </button>
+        <button class="open-button" id="openButton" type="button">
+          <span>Открыть письмо</span>
+          <span class="arrow">↓</span>
+        </button>
+      </section>
+
+      <article class="letter" id="letter" aria-hidden="true">
+        <div class="letter-glow"></div>
+        <header class="letter-header">
+          <p class="date">Маленькая книга о большой любви</p>
+          <div class="tiny-heart">♥</div>
+        </header>
+
+        <div class="book-pages" id="bookPages">
+          <section class="book-page active" aria-label="Страница 1">
+            <p class="page-kicker">Глава первая · о тебе</p>
+            <div class="letter-body">
+              <p class="dear">Моя дорогая...</p>
+              <p>
+                Ты вошла в мою жизнь и сделала мир теплее, ярче и намного
+                красивее. С тобой даже обычные мгновения становятся маленькими
+                чудесами.
+              </p>
+              <p>
+                Если бы моё сердце было книгой, самой любимой её главой всегда
+                была бы та, где есть ты.
+              </p>
+            </div>
+            <div class="page-flourish" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</div>
+          </section>
+
+          <section class="book-page" aria-label="Страница 2" aria-hidden="true">
+            <p class="page-kicker">Глава вторая · наши мгновения</p>
+            <div class="letter-body">
+              <p class="dear">Моё любимое счастье</p>
+              <p>
+                Мне нравится твой смех, твоя доброта и то, как рядом с тобой
+                даже самый обычный день становится особенным.
+              </p>
+              <p>
+                Я собираю наши мгновения в сердце, словно самые драгоценные
+                строки. И каждый раз, вспоминая их, снова улыбаюсь.
+              </p>
+              <p>Вот одно из них — маленькое, но очень дорогое мне.</p>
+            </div>
+            <div class="page-flourish" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</div>
+          </section>
+
+          <section class="book-page video-page" aria-label="Страница 3" aria-hidden="true">
+            <p class="page-kicker">Глава третья · сохранить навсегда</p>
+            <h2 class="video-title">Мгновение, которое хочется пересматривать</h2>
+            <video class="memory-video" controls playsinline preload="metadata">
+              <source src="./assets/videos/16.mp4" type="video/mp4">
+              Твой браузер не поддерживает воспроизведение видео.
+            </video>
+            <p class="video-caption">
+              В этом видео — частичка нашего счастья. Пусть оно напоминает тебе,
+              как много света ты приносишь в мою жизнь.
+            </p>
+            <div class="page-flourish" aria-hidden="true">♥</div>
+          </section>
+
+          <section class="book-page video-page" aria-label="Страница 4" aria-hidden="true">
+            <p class="page-kicker">Глава четвёртая · ещё одно воспоминание</p>
+            <h2 class="video-title">Хочу сохранить каждую такую минуту</h2>
+            <video class="memory-video" controls playsinline preload="metadata">
+              <source src="./assets/videos/15.mp4" type="video/mp4">
+              Твой браузер не поддерживает воспроизведение видео.
+            </video>
+            <p class="video-caption">
+              Пересматриваю это — и снова чувствую, как мне повезло, что в моей
+              жизни есть ты. Пусть таких тёплых мгновений будет ещё очень много.
+            </p>
+            <div class="page-flourish" aria-hidden="true">♥</div>
+          </section>
+
+          <section class="book-page final-page" aria-label="Страница 5" aria-hidden="true">
+            <p class="page-kicker">Глава пятая · я выбираю тебя</p>
+            <div class="letter-body">
+              <p class="dear">Моё самое родное чудо</p>
+              <p>
+                Любить тебя — значит быть рядом и в радостные дни, и в
+                непростые. Принимать тебя настоящую и всегда держать за руку.
+              </p>
+              <p>
+                С тобой хочется мечтать смелее, улыбаться чаще и становиться
+                лучше. Ты — мой уют, вдохновение и самое дорогое сокровище.
+              </p>
+            </div>
+            <div class="page-flourish" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</div>
+          </section>
+
+          <section class="book-page final-page" aria-label="Страница 6" aria-hidden="true">
+            <p class="page-kicker">Глава пятая · моё обещание</p>
+            <div class="letter-body">
+              <p class="dear">Я выбираю тебя</p>
+              <p>
+                И если бы я выбирал снова, то каждый раз выбирал бы тебя —
+                твою улыбку, твоё сердце и нашу историю.
+              </p>
+              <p class="promise">
+                Пусть впереди нас ждёт ещё много страниц, наполненных теплом,
+                смехом и любовью.
+              </p>
+            </div>
+            <footer class="signature">
+              <p>Навсегда твоё</p>
+              <span>Люблю тебя ♥</span>
+            </footer>
+            <div class="page-flourish" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</div>
+          </section>
+        </div>
+
+        <nav class="book-navigation" aria-label="Перелистывание страниц">
+          <button class="page-button" id="previousPage" type="button" aria-label="Предыдущая страница">
+            <span aria-hidden="true">←</span>
+            <span>Назад</span>
+          </button>
+          <p class="page-count" aria-live="polite">
+            <span id="currentPage">1</span> <span aria-hidden="true">/</span>
+            <span id="totalPages">6</span>
+          </p>
+          <button class="page-button" id="nextPage" type="button" aria-label="Следующая страница">
+            <span>Далее</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </nav>
+
+        <button class="close-letter" id="closeLetter" type="button" aria-label="Закрыть письмо">×</button>
+      </article>
+    </main>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
